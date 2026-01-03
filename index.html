@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+
+</head>
+<body>
+    <p id="greeting"></p>
+    <!-- Mode Buttons -->
+    <div class="mode-buttons">
+        <button onclick="toggleDarkMode()">🌙 Dark</button>
+        <button onclick="toggleEyeCare()">👁 Eye Care</button>
+    </div>
+    <header>
+        <h1>Clement-Dare Clement Ayodeji</h1>
+        <p>Computer Science Student | Web Developer in Training</p>
+    </header>
+
+    <section>
+        <img src="ceejay.jpg" alt="My Profile Picture">
+    </section>
+
+    <section>
+        <h2>About Me</h2>
+        <button onclick="toggleAbout()">Show / Hide About Me</button>
+        <p id="aboutText">
+             My name is Clement-Dare Clement Ayodeji, a student of Federal University Oye Ekiti, Falculty of Computing
+            I am a Computer Science student passionate about technology and problem solving.
+            I'm currently studying software development and enjoy learning how to build
+            websites and applications. My goal is to become a skilled developer and work
+            on real-world projects that solve meaningful problems.
+        </p>
+        
+    </section>
+
+    <section>
+        <h2>Connect With Me</h2>
+        <ul>
+            <li><a href="https://github.com/clementayo09-bot" target="_blank">GitHub</a></li>
+            <li><a href="https://twitter.com/clementayo09" target="_blank">Twitter (X)</a></li>
+            <li><a href="https://instagram.com/Big_c.jay" target="_blank">instagram</a></li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>Clement-Dare Clement Ayodeji</p>
+        <p>&copy; 2025 All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        // Fade-in animation
+        window.onload = function () {
+            document.body.style.opacity = "1";
+        };
+
+        // Toggle About Me
+        function toggleAbout() {
+            let about = document.getElementById("aboutText");
+            about.style.display = about.style.display === "none" ? "block" : "none";
+        }
+
+         // Dark Mode Toggle
+        function toggleDarkMode() {
+            document.body.classList.toggle("dark-mode");
+            document.body.classList.remove("eye-care");
+        }
+         // Eye Care Mode Toggle
+        function toggleEyeCare() {
+            document.body.classList.toggle("eye-care");
+            document.body.classList.remove("dark-mode");
+        }
+    </script>
+
+</body>
+</html>
